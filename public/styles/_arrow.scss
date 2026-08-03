@@ -1,0 +1,13 @@
+.arrow_left {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 3rem;
+}
+.arrow_right {
+  display: flex;
+  justify-content: flex-start;
+  padding-left: 3rem;
+  img {
+    transform: scaleX(-1);
+  }
+}

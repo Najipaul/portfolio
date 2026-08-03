@@ -1,0 +1,62 @@
+@use '../public/styles/_fonts';
+@use '../public/styles/_buttons';
+@use '../public/styles/_arrow';
+@use '../public/styles/_animations';
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Overpass';
+}
+
+h1 {
+  font-family: 'Syne';
+  font-size: 8rem;
+  font-weight: 800;
+}
+h2 {
+  font-family: 'Syne';
+  font-size: 5rem;
+  font-weight: 800;
+  &:hover {
+    color: #00bc8f;
+  }
+}
+.container {
+  max-width: 1920px;
+  margin-inline: auto;
+  padding: 0 3rem;
+}
+
+.anker {
+  color: #00bc8f;
+  cursor: pointer;
+
+  background-image: linear-gradient(currentColor, currentColor);
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  background-size: 0% 2px;
+
+  // transition: background-position 0.3s ease;
+
+  &:hover {
+    text-shadow:
+      0.02rem 0 0,
+      -0.02rem 0 0,
+      0 0.02rem 0,
+      0 -0.02rem 0;
+
+    // border-bottom: 2px solid;
+    background-size: 40% 2px;
+    transition: background-size 0.3s ease;
+    animation: line 0.3s ease-in-out forwards;
+  }
+}
+@keyframes line {
+  0% {
+    background-position: 0% 100%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}

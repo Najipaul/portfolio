@@ -1,0 +1,28 @@
+@keyframes moveDown {
+  0% {
+    transform: translateY(0);
+  }
+  90% {
+    transform: translateY(16rem);
+  }
+  100% {
+    transform: translateY(16rem);
+  }
+}
+@keyframes swing {
+  0% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(5vw, 3vw);
+  }
+  // 50% {
+  //   transform: translate(0, 0);
+  // }
+  75% {
+    transform: translate(-5vw, 0);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}

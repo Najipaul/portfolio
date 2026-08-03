@@ -1,0 +1,65 @@
+.banner_section {
+  position: relative;
+}
+.banner {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  height: 100vh;
+  margin: 0 auto;
+}
+h1 {
+  word-break: break-word;
+}
+.divider {
+  display: flex;
+  align-items: center;
+}
+.line {
+  flex: 1;
+  height: 5px;
+  background: black;
+  margin-right: 1rem;
+}
+.banner_name {
+  p {
+    font-family: 'Overpass';
+    font-size: 3rem;
+    font-weight: 700;
+    color: #00bc8f;
+  }
+}
+
+.banner_content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.mail {
+  position: absolute;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  bottom: 10%;
+  left: 0;
+  font-family: 'Overpass';
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.scroll {
+  position: absolute;
+  bottom: 10%;
+  right: 0;
+  font-family: 'Overpass';
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+}
+.arrow {
+  height: 16rem;
+  img {
+    animation: moveDown 1.5s ease-in-out infinite;
+  }
+  overflow: hidden;
+}
