@@ -1,0 +1,38 @@
+@use '_variables' as *;
+.references {
+  display: flex;
+  flex-wrap: wrap;
+}
+.reference {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 2rem;
+  border: 5px solid black;
+  margin: 1rem;
+  gap: 1rem;
+  &:hover {
+    border-color: $maincolor;
+    .quote {
+      color: $maincolor;
+    }
+  }
+}
+
+.author {
+  p {
+    font-family: 'Syne';
+  }
+  &__name {
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  text-align: center;
+  line-height: 1.5;
+}
+.quote {
+  font-size: 3rem;
+  font-style: italic;
+  line-height: 1;
+}
+

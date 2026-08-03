@@ -1,12 +1,17 @@
-@use '../public/styles/_fonts';
-@use '../public/styles/_buttons';
-@use '../public/styles/_arrow';
-@use '../public/styles/_animations';
+@use 'variables' as *;
+@use 'fonts';
+@use 'buttons';
+@use 'arrow';
+@use 'animations';
+
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
   font-family: 'Overpass';
+}
+section {
+padding-bottom: 4rem;
 }
 
 h1 {
@@ -19,13 +24,29 @@ h2 {
   font-size: 5rem;
   font-weight: 800;
   &:hover {
-    color: #00bc8f;
+    color: $maincolor;
   }
+}
+h3 {
+  font-family: 'Syne';
+  font-size: 3rem;
+  font-weight: 800;
 }
 .container {
   max-width: 1920px;
   margin-inline: auto;
   padding: 0 3rem;
+}
+.section_head{
+    display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 1rem;
+  padding-bottom: 4rem;
+  p{
+    max-width: 60ch;
+    align-self: center;
+  }
 }
 
 .anker {

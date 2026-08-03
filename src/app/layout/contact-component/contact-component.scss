@@ -1,0 +1,71 @@
+@use 'variables' as *;
+.divider {
+  position: relative;
+  padding-bottom: 4rem;
+}
+.divider_background {
+  position: absolute;
+  inset: 0;
+  background: black;
+  clip-path: polygon(0 0, 100% 100%, 0 100%);
+
+  margin-bottom: -1px;
+}
+.contact {
+  background: black;
+  color: white;
+}
+
+h2 {
+  text-align: left;
+  padding-bottom: 2rem;
+}
+.subline {
+  color: $maincolor;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  gap: 1rem;
+  width: 100%;
+  max-width: 600px;
+button{
+filter: invert(1);
+align-self: center;
+}
+  input,
+  textarea {
+    background: transparent;
+    color: white;
+    
+    border: none;
+    border-bottom: 2px solid white;
+    padding: 0.5rem;
+    font-size: 1rem;
+    width: 100%;
+    
+
+    &::placeholder {
+      color: white;
+    }
+  }
+    input[type='checkbox'] {
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid white;
+  background: transparent;
+  cursor: pointer;
+
+  &:checked {
+    background: $maincolor;
+  }}}
+  .privacy {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }

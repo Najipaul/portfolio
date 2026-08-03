@@ -31,7 +31,10 @@
             ],
             "styles": [
               "src/styles.scss"
-            ]
+            ],
+                "stylePreprocessorOptions": {
+      "includePaths": ["public/styles"]
+    }
           },
           "configurations": {
             "production": {

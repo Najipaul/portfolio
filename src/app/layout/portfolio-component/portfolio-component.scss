@@ -1,16 +1,10 @@
-.portfolio_content {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  gap: 1rem;
-  padding-bottom: 4rem;
-}
+@use 'variables' as *;
+
 .projects {
   display: flex;
   flex-direction: column;
   align-self: stretch;
+  gap: 6dvh;
 }
 .project {
   display: flex;
@@ -38,6 +32,14 @@
       transition: transform 0.4s ease;
     }
   }
+  &.reverse {
+    flex-direction: row-reverse;
+  }
+}
+.used_skills{
+font-family: 'Overpass';
+font-size: 1.5rem;
+color: $maincolor;
 }
 .image_wrapper {
   position: relative;
@@ -56,22 +58,29 @@
   position: absolute;
   inset: 0;
   transform: translate(2vw, 2vw);
+  &.reverse {
+    transform: translate(-2vw, 2vw);
+  }
 }
 
 .icon_wrapper {
   visibility: hidden;
   position: absolute;
+  width: 3rem;
+  height: 3rem;
   top: 50%;
   left: 100%;
-  transform: translate(-50%, -50%) rotate(135deg);
+  transform: translate(calc(-50% + 2.5px), -50%);
   transition:
     opacity 0.3s ease,
     visibility 0.3s ease;
-
+  &.reverse {
+    left: auto;
+    right: 100%;
+    transform: translate(calc(50% - 2.5px), -50%) scaleX(-1);
+  }
   img {
     transition: transform 0.4s ease;
-    width: 3rem;
-    height: 3rem;
   }
 }
 .project_number {
@@ -83,6 +92,10 @@
     font-size: clamp(1rem, 3vw, 3rem);
     font-family: 'Syne';
     font-weight: 700;
+  }
+  &.reverse {
+    right: auto;
+    left: 0;
   }
 }
 
@@ -106,4 +119,7 @@
   margin: calc(3vw + 2rem);
   transform: translateX(-120%);
   visibility: hidden;
+  &.reverse {
+    transform: translateX(120%);
+  }
 }
