@@ -1,40 +1,56 @@
+@use 'variables' as *;
 .about {
   display: flex;
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
   align-items: center;
   padding: 2rem 0;
+  @include responsive(md) {
+    flex-direction: column;
+    
+.image_wrapper img{
+  width: 100%;
+min-width: 250px;}
+
+}
 }
 .image_wrapper {
   position: relative;
-  width: 45vw;
-  height: 45vw;
-  // &:hover {
-  //   transform: translate(20px, 20px);
-  //   border: 2px solid #fd0000;
-  // }
+  align-self: flex-start;
   img {
-    width: 45vw;
-    height: 45vw;
+    width: 30vw;
+    aspect-ratio: 1/1;
+    max-width: 600px;
+    min-width: 300px;
     object-fit: cover;
   }
 }
 .frame {
   position: absolute;
-  width: 45vw;
-  height: 45vw;
+  inset: 0;
+  // width: 30vw;
+  // height: 30vw;
+  // max-width: 400px;
+  // max-height: 600px;
+  // min-width: 300px;
+  // min-height: 300px;
   transform: translate(2vw, 2vw);
 
   &:hover {
-  border: 5px solid #fd0000;  }
+    border: 5px solid var(--maincolor);
+  }
 }
 .about_content {
-  width: 50%;
-  align-self: stretch;
+  // width: 50%;
+  // align-self: stretch;
   display: flex;
+  flex: 1;
   flex-direction: column;
   justify-content: space-between;
   gap: 1rem;
   font-size: 1.5rem;
+  min-width: 300px;
   button {
     align-self: center;
   }

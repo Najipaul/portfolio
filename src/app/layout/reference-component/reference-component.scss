@@ -12,9 +12,9 @@
   margin: 1rem;
   gap: 1rem;
   &:hover {
-    border-color: $maincolor;
+    border-color: var(--maincolor);
     .quote {
-      color: $maincolor;
+      color: var(--maincolor);
     }
   }
 }

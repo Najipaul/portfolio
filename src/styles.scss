@@ -11,46 +11,46 @@
   font-family: 'Overpass';
 }
 section {
-padding-bottom: 4rem;
+  padding-bottom: 4rem;
 }
 
 h1 {
   font-family: 'Syne';
-  font-size: 8rem;
+  font-size: clamp(2rem, 0.6154rem + 6.1538vw, 8rem);
   font-weight: 800;
 }
 h2 {
   font-family: 'Syne';
-  font-size: 5rem;
+  font-size: clamp(1.5rem, 0.6154rem + 6.1538vw, 5rem);
   font-weight: 800;
   &:hover {
-    color: $maincolor;
+    color: var(--maincolor);
   }
 }
 h3 {
   font-family: 'Syne';
-  font-size: 3rem;
+  font-size: clamp(1.5rem, 1.2rem + 1.5vw, 3rem);
   font-weight: 800;
 }
 .container {
   max-width: 1920px;
   margin-inline: auto;
-  padding: 0 3rem;
+  padding: 0 clamp(0.5rem, -0.0769rem + 2.5641vw, 3rem);
 }
-.section_head{
-    display: flex;
+.section_head {
+  display: flex;
   flex-direction: column;
   text-align: center;
   gap: 1rem;
   padding-bottom: 4rem;
-  p{
+  p {
     max-width: 60ch;
     align-self: center;
   }
 }
 
 .anker {
-  color: #00bc8f;
+  color: var(--maincolor);
   cursor: pointer;
 
   background-image: linear-gradient(currentColor, currentColor);

@@ -15,5 +15,10 @@ button {
 }
 
 .small_button {
-  border: none;
+    padding: 0.2rem 1rem;
+    &:hover {
+    padding: 0.2rem 1rem;
+    font-weight:400;
+  }
+
 }

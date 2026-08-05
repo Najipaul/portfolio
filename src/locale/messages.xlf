@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="3785128619761883716" datatype="html">
+        <source> I’m a developer with a passion for turning ambitious ideas into digital experiences that feel effortless, intuitive, and genuinely memorable. I combine clean code, thoughtful design, and a relentless attention to detail to build solutions that don’t just work, but stand out. Whether I’m developing independently or collaborating with a team, I approach every project with curiosity, precision, and the unreasonable belief that “good enough” is rarely good enough. Based in Cologne and open to remote opportunities, I’m always ready for the next challenge worth obsessing over. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/about-component/about-component.html</context>
+          <context context-type="linenumber">6,12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9097540088045253194" datatype="html">
+        <source>Based in Cologne</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/about-component/about-component.html</context>
+          <context context-type="linenumber">17,18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1316291176528771895" datatype="html">
+        <source>Open to Work remote</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/about-component/about-component.html</context>
+          <context context-type="linenumber">21,22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1153721192129533394" datatype="html">
+        <source>Contact me</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/about-component/about-component.html</context>
+          <context context-type="linenumber">24,25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4948475738574539046" datatype="html">
+        <source>Say Hello!</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">10,11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="9148561586346557785" datatype="html">
+        <source>Got an Ambitious Idea? Let’s Make the Internet Jealous.</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">11,12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1905229302532684984" datatype="html">
+        <source> Have a project in mind, an ambitious idea waiting to be brought to life, or simply feel like starting a great conversation? Don’t hesitate to reach out. I’m always open to new collaborations, creative challenges, and connecting with developers, designers, and curious minds who believe that exceptional work begins with an equally exceptional exchange of ideas. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">13,16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4828836707668728450" datatype="html">
+        <source> I&apos;ve read the <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;/privacy&quot;&gt;"/>privacy policy<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> and agree to the processing of my data as outlined. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">28,30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1939533895509504108" datatype="html">
+        <source>send message</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">32,33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5891707175321515013" datatype="html">
+        <source>Imprint</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/footer-component/footer-component.html</context>
+          <context context-type="linenumber">14,15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6560908092508819266" datatype="html">
+        <source> Explore a carefully curated selection of my work and discover how ideas evolve into thoughtfully crafted digital experiences. Each project offers a closer look at my approach, combining creativity, technical precision, strategic thinking, and meticulous attention to detail. Interact with the projects to experience my skills in action and see how ambitious concepts are transformed into polished, engaging, and memorable results. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/portfolio-component/portfolio-component.html</context>
+          <context context-type="linenumber">6,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6447174645373890563" datatype="html">
+        <source> El Humano Loco is a fast-paced browser game packed with playful chaos and unconventional challenges. Building it allowed me to combine game logic, interaction design, and creative problem-solving. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/portfolio-component/portfolio-component.html</context>
+          <context context-type="linenumber">27,29</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/portfolio-component/portfolio-component.html</context>
+          <context context-type="linenumber">51,53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="449712922219700420" datatype="html">
+        <source>References</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/reference-component/reference-component.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1218327591342577497" datatype="html">
+        <source> Whether working independently or alongside a team, I bring dedication, clarity, and a strong sense of responsibility to every project. But the most meaningful perspective comes from those who have worked with me — here’s what my colleagues have to say. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/reference-component/reference-component.html</context>
+          <context context-type="linenumber">6,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2384794944752816000" datatype="html">
+        <source> This man is built different. Give him a vague idea, an impossible deadline, and half the information — and he’ll somehow return with something better than you originally imagined. Working with him doesn’t feel like ordinary collaboration; it feels like watching someone casually bend reality in real time. </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/reference-component/reference-component.html</context>
+          <context context-type="linenumber">20,23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7941421879737695966" datatype="html">
+        <source> “I’m still not entirely convinced he’s operating under the same laws of physics as the rest of us. Problems that would take most people days somehow disappear before lunch — usually replaced by a solution nobody else had even considered.” </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/reference-component/reference-component.html</context>
+          <context context-type="linenumber">33,35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="414504368527150183" datatype="html">
+        <source> “Calling him talented would be a catastrophic understatement. He doesn’t merely solve problems — he identifies problems that haven’t happened yet, eliminates them pre-emptively, and somehow improves the entire project in the process. At this point, I’m fairly certain he was assembled in a secret laboratory specifically to make the rest of us look inefficient.” </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/reference-component/reference-component.html</context>
+          <context context-type="linenumber">45,48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8561129210430791979" datatype="html">
+        <source>My skills</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/skills-component/skills-component.html</context>
+          <context context-type="linenumber">4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2325652975708894020" datatype="html">
+        <source>Don’t see the skill you need? <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;anker&quot;&gt;"/>Contact me<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/> I’m always ready to learn!</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/skills-component/skills-component.html</context>
+          <context context-type="linenumber">50,51</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

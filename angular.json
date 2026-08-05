@@ -16,10 +16,23 @@
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
+      "i18n": {
+"sourceLocale": {
+    "code": "en-US",
+    "subPath": ""
+  },
+  "locales": {
+    "de": {
+      "translation": "src/locale/messages.de.xlf",
+      "subPath": "de"
+    }
+  }
+      },
       "architect": {
         "build": {
           "builder": "@angular/build:application",
           "options": {
+            "localize": true,
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
@@ -29,12 +42,11 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.scss"
-            ],
-                "stylePreprocessorOptions": {
-      "includePaths": ["public/styles"]
-    }
+            "styles": ["src/styles.scss"],
+            "stylePreprocessorOptions": {
+              "includePaths": ["public/styles"]
+            },
+            "polyfills": ["@angular/localize/init"]
           },
           "configurations": {
             "production": {
@@ -56,6 +68,9 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+            },
+            "de": {
+              "localize": ["de"]
             }
           },
           "defaultConfiguration": "production"
@@ -68,8 +83,12 @@
             },
             "development": {
               "buildTarget": "portfolio:build:development"
+            },
+            "de": {
+              "buildTarget": "portfolio:build:development,de"
             }
           },
+                      
           "defaultConfiguration": "development"
         },
         "test": {

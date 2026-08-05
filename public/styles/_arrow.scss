@@ -2,12 +2,16 @@
   display: flex;
   justify-content: flex-end;
   padding-right: 3rem;
+    img {
+height: clamp(4.6875rem, 2.5rem + 10.9375vw, 15.625rem);;
+  }
 }
 .arrow_right {
   display: flex;
   justify-content: flex-start;
   padding-left: 3rem;
   img {
+    height: clamp(4.6875rem, 2.5rem + 10.9375vw, 15.625rem);;
     transform: scaleX(-1);
   }
 }

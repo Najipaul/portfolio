@@ -1,0 +1,30 @@
+.footer {
+  background: black;
+}
+.footer_content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  filter: invert(1);
+}
+.footer_logo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  // flex-direction: column;
+  gap: 1rem;
+}
+.footer_legal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer_socials {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  filter: invert(1);
+}
+.footer{
+padding-bottom: 1rem;
+}

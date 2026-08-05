@@ -1,2 +1,27 @@
+// $maincolor: #00bc8f;
+:root {
+  // --maincolor: #00bc8f;
+  --maincolor: #00bc8f;
+  --deactivated-maincolor: #4b47ff;
+}
 
-$maincolor: #00bc8f;
+body.darkmode {
+  // --maincolor: red;
+  --maincolor: #4b47ff;
+  --deactivated-maincolor: #00bc8f;
+}
+$breakpoints: (
+  sm: 480px,
+  md: 768px,
+  lg: 1024px,
+);
+$min-max: (
+  min: min-width,
+  max: max-width,
+);
+
+@mixin responsive($breakpoint, $mm: max) {
+  @media screen and (#{map-get($min-max, $mm)}: map-get($breakpoints, $breakpoint)) {
+    @content;
+  }
+}

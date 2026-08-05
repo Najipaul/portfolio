@@ -1,3 +1,4 @@
+@use 'variables' as *;
 .banner_section {
   position: relative;
 }
@@ -24,9 +25,9 @@ h1 {
 .banner_name {
   p {
     font-family: 'Overpass';
-    font-size: 3rem;
+    font-size: clamp(1.5rem, 1.2rem + 1.5vw, 3rem);
     font-weight: 700;
-    color: #00bc8f;
+    color: var(--maincolor);
   }
 }
 
