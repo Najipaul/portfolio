@@ -2,13 +2,23 @@ button {
   background-color: #ffffff00;
   cursor: pointer;
   padding: 0.5rem 1rem;
-  border: 2px solid #000000;
+  border: 3px solid #000000;
   transition: all 0.3s ease-in-out;
   align-self: flex-start;
   font-size: 1.5rem;
+  a{
+    text-decoration: none;
+    color: black;
+    &:visited {
+      color: black;
+    }
+  }
   &:hover {
     background-color: #000000;
-    color: #ffffff;
+  a{
+    text-decoration: none;
+    color: white;
+  }
     font-weight: bold;
     padding: 0.5rem 3rem;
   }
@@ -19,6 +29,7 @@ button {
     &:hover {
     padding: 0.2rem 1rem;
     font-weight:400;
+        color: white;
   }
 
 }

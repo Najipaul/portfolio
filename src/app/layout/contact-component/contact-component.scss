@@ -1,16 +1,4 @@
-@use 'variables' as *;
-.divider {
-  position: relative;
-  padding-bottom: 4rem;
-}
-.divider_background {
-  position: absolute;
-  inset: 0;
-  background: black;
-  clip-path: polygon(0 0, 100% 100%, 0 100%);
 
-  margin-bottom: -1px;
-}
 .contact {
   position: relative;
   background: black;
@@ -34,37 +22,58 @@ h2 {
   gap: 1rem;
   width: 100%;
   max-width: 600px;
-  button {
-    filter: invert(1);
-    align-self: center;
-  }
-  input,
-  textarea {
-    background: transparent;
-    color: white;
-    border: none;
-    border-bottom: 2px solid white;
-    padding: 0.5rem;
-    font-size: 1rem;
-    width: 100%;
+}
+button {
+  filter: invert(1);
+  align-self: center;
+  &:disabled {
+          filter: invert(0);
+    border-color: grey;
+    color: grey;
+    &:hover {
 
-    &::placeholder {
-      color: white;
-    }
-  }
-  input[type='checkbox'] {
-    appearance: none;
-    width: 1rem;
-    height: 1rem;
-    border: 2px solid white;
-    background: transparent;
-    cursor: pointer;
-    &:checked {
-      background: var(--maincolor);
+      color: red;
+      border-color: red;
+      font-weight: 400;
+      padding: 0.5rem 1rem;
     }
   }
 }
+input,
+textarea {
+  background: transparent;
+  color: white;
+  border: none;
+  border-bottom: 2px solid white;
+  padding: 0.5rem;
+  font-size: 1rem;
+  width: 100%;
+  &.ng-touched,
+  &:focus {
+    border: 2px solid white;
+    outline: none;
+  }
+  &::placeholder {
+    color: white;
+  }
+}
+textarea {
+  resize: vertical;
+}
+input[type='checkbox'] {
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid white;
+  background: transparent;
+  cursor: pointer;
+  &:checked {
+    background: var(--maincolor);
+  }
+}
+
 .privacy {
+  position: relative;
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -76,7 +85,60 @@ h2 {
   filter: invert(1);
   transform: rotate(180deg);
   position: absolute;
-  position: absolute;
   bottom: 0;
   right: 0;
+  img {
+  height: clamp(3rem, 2rem + 5vw, 8rem);
+  }
+
+}
+.field {
+  position: relative;
+}
+.field label {
+  position: absolute;
+  left: 0.5rem;
+  top: 12px;
+  background: black;
+  padding: 0 0.25rem;
+  pointer-events: none;
+  transition: transform 0.2s ease;
+}
+input.ng-touched + label,
+input:focus + label,
+textarea.ng-touched + label,
+textarea:focus + label {
+  transform: translateY(-1.3rem) scale(0.85);
+}
+.invalid {
+  color: red;
+}
+
+.icon {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  right: 1rem;
+  top: 20px;
+  // top: 34%;
+
+  transform: translateY(-50%);
+  height: 30px;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+  font-size: 1.25rem;
+  &__invalid {
+    background: red;
+  }
+  &__valid {
+    background: greenyellow;
+    cursor: default;
+  }
 }

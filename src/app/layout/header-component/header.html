@@ -1,12 +1,11 @@
-<div class="header_wrapper">
+<div class="header_wrapper" id="header">
   <section class="header container">
-    <img src="icons/logo-nk.svg" alt="Logo" class="logo" />
+    <a href="#banner"><img src="icons/logo-nk.svg" alt="Logo" class="logo" /></a>
     <div class="menu">
       <div class="languages">
         <div class="theme_color" (click)="toggleColors()"></div>
         <button class="de small_button" id="language" (click)="toggleLang()">{{ localeId.startsWith('de') ? 'EN' : 'DE' }}</button>
       </div>
-      <nav>...</nav>
     </div>
   </section>
 </div>

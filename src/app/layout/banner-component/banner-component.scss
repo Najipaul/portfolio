@@ -56,7 +56,12 @@ h1 {
   font-size: 1.5rem;
   font-weight: 600;
   text-align: center;
+a {
+    text-decoration: none;
+    color: black;
+  }
 }
+
 .arrow {
   height: 16rem;
   img {

@@ -26,9 +26,9 @@
           <context context-type="linenumber">21,22</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="1153721192129533394" datatype="html">
-        <source>Contact me</source>
-        <target>Kontaktiere mich</target>
+      <trans-unit id="8358396297220478261" datatype="html">
+        <source><x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;#contact&quot;&gt;"/>Contact me<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></source>
+        <target><x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;#contact&quot;&gt;"/>Kontaktiere mich<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/about-component/about-component.html</context>
           <context context-type="linenumber">24,25</context>
@@ -39,7 +39,7 @@
         <target>Sag Hallo!</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
-          <context context-type="linenumber">10,11</context>
+          <context context-type="linenumber">7,8</context>
         </context-group>
       </trans-unit>
       <trans-unit id="9148561586346557785" datatype="html">
@@ -47,7 +47,7 @@
         <target>Hast du eine ehrgeizige Idee? Lass uns das Internet neidisch machen.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
-          <context context-type="linenumber">11,12</context>
+          <context context-type="linenumber">8,9</context>
         </context-group>
       </trans-unit>
       <trans-unit id="1905229302532684984" datatype="html">
@@ -55,7 +55,47 @@
         <target> Hast du ein Projekt im Kopf, eine ehrgeizige Idee, die darauf wartet, zum Leben erweckt zu werden, oder möchtest einfach ein gutes Gespräch beginnen? Zögere nicht, dich zu melden. Ich bin immer offen für neue Kooperationen, kreative Herausforderungen und den Austausch mit Entwicklern, Designern und neugierigen Köpfen, die daran glauben, dass außergewöhnliche Arbeit mit einem ebenso außergewöhnlichen Ideenaustausch beginnt. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
-          <context context-type="linenumber">13,16</context>
+          <context context-type="linenumber">10,13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8203367621031610680" datatype="html">
+        <source>Your name</source>
+        <target>Dein Name</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">20,21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3389573603366324020" datatype="html">
+        <source>Please enter full name</source>
+        <target>Bitte vollständigen Namen eingeben</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">23,24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1769661379068269645" datatype="html">
+        <source>Your email</source>
+        <target>Deine E-Mail</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">31,32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5656388392004772224" datatype="html">
+        <source>email is not valid</source>
+        <target>E-Mail ist ungültig</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">34,35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1391056849737890767" datatype="html">
+        <source>Your message</source>
+        <target>Deine Nachricht</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">42,43</context>
         </context-group>
       </trans-unit>
       <trans-unit id="4828836707668728450" datatype="html">
@@ -63,7 +103,7 @@
         <target> Ich habe die <x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;/privacy&quot;&gt;"/>Datenschutzerklärung<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/> gelesen und stimme der Verarbeitung meiner Daten wie beschrieben zu. </target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
-          <context context-type="linenumber">28,30</context>
+          <context context-type="linenumber">54,56</context>
         </context-group>
       </trans-unit>
       <trans-unit id="1939533895509504108" datatype="html">
@@ -71,7 +111,7 @@
         <target>Nachricht senden</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
-          <context context-type="linenumber">32,33</context>
+          <context context-type="linenumber">58,59</context>
         </context-group>
       </trans-unit>
       <trans-unit id="5891707175321515013" datatype="html">
@@ -79,7 +119,11 @@
         <target>Impressum</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/footer-component/footer-component.html</context>
-          <context context-type="linenumber">14,15</context>
+          <context context-type="linenumber">18,19</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/imprint/imprint.html</context>
+          <context context-type="linenumber">3,5</context>
         </context-group>
       </trans-unit>
       <trans-unit id="6560908092508819266" datatype="html">
@@ -144,18 +188,210 @@
       </trans-unit>
       <trans-unit id="8561129210430791979" datatype="html">
         <source>My skills</source>
-        <target>Skills</target>
+        <target>Meine Fähigkeiten</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/skills-component/skills-component.html</context>
           <context context-type="linenumber">4</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="2325652975708894020" datatype="html">
-        <source>Don’t see the skill you need? <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;anker&quot;&gt;"/>Contact me<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/> I’m always ready to learn!</source>
-        <target>Nicht die passende Fähigkeit dabei? <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;anker&quot;&gt;"/>Kontaktiere mich<x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/> Ich bin immer bereit, Neues zu lernen!</target>
+      <trans-unit id="1051901828638751844" datatype="html">
+        <source>Don’t see the skill you need? <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;anker&quot;&gt;"/><x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;#contact&quot;&gt;"/>Contact me<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/> I’m always ready to learn!</source>
+        <target>Nicht die passende Fähigkeit dabei? <x id="START_TAG_SPAN" ctype="x-span" equiv-text="&lt;span class=&quot;anker&quot;&gt;"/><x id="START_LINK" ctype="x-a" equiv-text="&lt;a href=&quot;#contact&quot;&gt;"/>Kontaktiere mich<x id="CLOSE_LINK" ctype="x-a" equiv-text="&lt;/a&gt;"/><x id="CLOSE_TAG_SPAN" ctype="x-span" equiv-text="&lt;/span&gt;"/> Ich bin immer bereit, Neues zu lernen!</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/skills-component/skills-component.html</context>
           <context context-type="linenumber">50,51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2357603840212588000" datatype="html">
+        <source>Information pursuant to § 5 DDG</source>
+        <target>Angaben gemäß § 5 DDG</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/imprint/imprint.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7922989125096435449" datatype="html">
+        <source>Contact</source>
+        <target>Kontakt</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/imprint/imprint.html</context>
+          <context context-type="linenumber">13,14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2176353639961405064" datatype="html">
+        <source>Phone: 02102 796967</source>
+        <target>Telefon: 02102 796967</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/imprint/imprint.html</context>
+          <context context-type="linenumber">14,15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6222679366156230659" datatype="html">
+        <source>Responsible for content</source>
+        <target>Redaktionell verantwortlich</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/imprint/imprint.html</context>
+          <context context-type="linenumber">18,19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4031325479416218616" datatype="html">
+        <source>Liability for content</source>
+        <target>Haftung für Inhalte</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/imprint/imprint.html</context>
+          <context context-type="linenumber">24,25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2621259391712374353" datatype="html">
+        <source> As a service provider, I am responsible for my own content on these pages in accordance with § 7 para. 1 DDG under the general laws. However, according to §§ 8 to 10 DDG, I as a service provider am not obligated to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity. </source>
+        <target> Als Diensteanbieter bin ich gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG bin ich als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/imprint/imprint.html</context>
+          <context context-type="linenumber">26,29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2075928459912377676" datatype="html">
+        <source>Liability for links</source>
+        <target>Haftung für Links</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/imprint/imprint.html</context>
+          <context context-type="linenumber">33,34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1474020966262804768" datatype="html">
+        <source> My offer contains links to external third-party websites over whose content I have no influence. Therefore, I cannot assume any liability for this third-party content. The respective provider or operator of the linked pages is always responsible for their content. </source>
+        <target> Mein Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte ich keinen Einfluss habe. Deshalb kann ich für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/imprint/imprint.html</context>
+          <context context-type="linenumber">35,37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8768506950499277937" datatype="html">
+        <source>Copyright</source>
+        <target>Urheberrecht</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/imprint/imprint.html</context>
+          <context context-type="linenumber">41,42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4221151233715018148" datatype="html">
+        <source> The content and works created by the site operator on these pages are subject to German copyright law. Reproduction, editing, distribution and any kind of use outside the limits of copyright law require the written consent of the respective author or creator. </source>
+        <target> Die durch den Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/imprint/imprint.html</context>
+          <context context-type="linenumber">43,45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8439955599488894226" datatype="html">
+        <source>Privacy Policy</source>
+        <target>Datenschutzerklärung</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">3,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7930291434625705850" datatype="html">
+        <source>1. Data protection at a glance</source>
+        <target>1. Datenschutz auf einen Blick</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5963520213418248336" datatype="html">
+        <source> The following information provides a simple overview of what happens to your personal data when you visit this website. Personal data is any data that can be used to identify you personally. </source>
+        <target> Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können. </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">8,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5561879921486381670" datatype="html">
+        <source>2. Responsible party</source>
+        <target>2. Verantwortliche Stelle</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">15,16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="690552222116560248" datatype="html">
+        <source>3. Hosting</source>
+        <target>3. Hosting</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">23,24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5973186837012430951" datatype="html">
+        <source> This website is hosted by an external service provider (host). The personal data collected on this website is stored on the host&apos;s servers. When you visit this website, the host automatically collects and stores information in server log files that your browser transmits, such as IP address, browser type, and the time of the request. This is done on the basis of our legitimate interest in the secure and efficient provision of our website (Art. 6 para. 1 lit. f GDPR). </source>
+        <target> Diese Website wird bei einem externen Dienstleister (Host) gehostet. Die personenbezogenen Daten, die auf dieser Website erfasst werden, werden auf den Servern des Hosts gespeichert. Wenn Sie diese Website besuchen, erfasst und speichert der Host automatisch Informationen in Server-Log-Dateien, die Ihr Browser übermittelt, etwa IP-Adresse, Browsertyp und den Zeitpunkt der Anfrage. Dies erfolgt auf Grundlage unseres berechtigten Interesses an der sicheren und effizienten Bereitstellung unserer Website (Art. 6 Abs. 1 lit. f DSGVO). </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">25,29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5811189608241031494" datatype="html">
+        <source>4. Contact form</source>
+        <target>4. Kontaktformular</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">35,36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7082488478636391596" datatype="html">
+        <source> If you send us inquiries via the contact form, your details from the form, including the contact data you provide there (name, email address, message), will be stored by us for the purpose of processing the inquiry and in case of follow-up questions. We do not pass on this data without your consent. The processing is based on your consent (Art. 6 para. 1 lit. a GDPR); you can revoke this consent at any time. The data will remain with us until you request its deletion or the purpose for storing the data no longer applies. </source>
+        <target> Wenn Sie uns über das Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem Formular inklusive der von Ihnen dort angegebenen Kontaktdaten (Name, E-Mail-Adresse, Nachricht) zur Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter. Die Verarbeitung erfolgt auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO); Sie können diese Einwilligung jederzeit widerrufen. Die Daten verbleiben bei uns, bis Sie uns zur Löschung auffordern oder der Zweck für die Datenspeicherung entfällt. </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">37,42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7687482514374310852" datatype="html">
+        <source>5. Fonts</source>
+        <target>5. Schriftarten</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">47,48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4620175636446338103" datatype="html">
+        <source> This website uses locally hosted fonts. The fonts are stored on our own server and are not loaded from external providers, so no connection to third-party servers is established. </source>
+        <target> Diese Website verwendet lokal gehostete Schriftarten. Die Schriftarten sind auf unserem eigenen Server gespeichert und werden nicht von externen Anbietern geladen, sodass keine Verbindung zu Servern Dritter hergestellt wird. </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">49,50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3300209731964240569" datatype="html">
+        <source>6. Local storage</source>
+        <target>6. Lokaler Speicher</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">55,56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2909754191887785981" datatype="html">
+        <source> This website uses your browser&apos;s session storage to temporarily store technical information (such as your scroll position when switching languages). This data is stored only in your browser, is not transmitted to us, and is deleted when you close the browser tab. </source>
+        <target> Diese Website nutzt den Session Storage Ihres Browsers, um vorübergehend technische Informationen zu speichern (etwa Ihre Scroll-Position beim Sprachwechsel). Diese Daten werden ausschließlich in Ihrem Browser gespeichert, nicht an uns übermittelt und beim Schließen des Browser-Tabs gelöscht. </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">57,59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3997443693382574892" datatype="html">
+        <source>7. Your rights</source>
+        <target>7. Ihre Rechte</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">64,65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5435077261473441948" datatype="html">
+        <source> You have the right at any time to receive information about your stored personal data, its origin and recipients, and the purpose of the data processing, free of charge. You also have the right to request the correction or deletion of this data. In addition, you have the right to restrict processing, a right to data portability, and the right to lodge a complaint with the competent supervisory authority. For this and any other questions about data protection, you can contact us at any time. </source>
+        <target> Sie haben jederzeit das Recht, unentgeltlich Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger sowie den Zweck der Datenverarbeitung zu erhalten. Sie haben außerdem das Recht, die Berichtigung oder Löschung dieser Daten zu verlangen. Darüber hinaus steht Ihnen ein Recht auf Einschränkung der Verarbeitung, ein Recht auf Datenübertragbarkeit sowie ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu. Hierzu sowie zu weiteren Fragen zum Thema Datenschutz können Sie sich jederzeit an uns wenden. </target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
+          <context context-type="linenumber">66,71</context>
         </context-group>
       </trans-unit>
     </body>

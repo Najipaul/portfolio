@@ -5,6 +5,7 @@
 @use 'animations';
 
 * {
+    scroll-behavior: smooth;
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -59,7 +60,9 @@ h3 {
   background-size: 0% 2px;
 
   // transition: background-position 0.3s ease;
-
+a{
+  text-decoration: none;
+}
   &:hover {
     text-shadow:
       0.02rem 0 0,
@@ -73,6 +76,30 @@ h3 {
     animation: line 0.3s ease-in-out forwards;
   }
 }
+
+a {
+  color: var(--maincolor);
+  cursor: pointer;
+  text-decoration: underline;
+  &:visited {
+    color: var(--maincolor);
+  }
+}
+
+
+#about, #skills, #contact, #portfolio {
+  scroll-margin-top: 12vw;
+  @include responsive(lg) {
+    scroll-margin-top: 15vw;
+  }
+    @include responsive(md) {
+    scroll-margin-top: 20vw;
+  }
+      @include responsive(sm) {
+    scroll-margin-top: 35vw;
+  }
+}
+
 @keyframes line {
   0% {
     background-position: 0% 100%;

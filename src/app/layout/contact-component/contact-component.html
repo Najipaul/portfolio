@@ -1,8 +1,5 @@
-<div class="divider">
-  <div class="divider_background"></div>
-  <div class="arrow_left"><img src="images/arrow-big.png" alt="Arrow Right" /></div>
-</div>
-<section class="contact">
+
+<section id="contact" class="contact">
   <div class="container">
     <div class="arrow_wrapper">
     
@@ -18,10 +15,39 @@
       </p>
     </div>
     <form [formGroup]="contactForm" class="contact_form" (ngSubmit)="formSubmit()">
-      
-      <input type="text" id="name" formControlName="name" placeholder="Your name" />
-      <input type="text" id="email" formControlName="email" placeholder="Your email" />
-      <textarea formControlName="message" placeholder="Your message"></textarea>
+      <div class="field">
+      <input type="text" id="name" formControlName="name" placeholder=" " />
+    <label for="name" i18n>Your name</label>
+      @if (contactForm.controls.name.touched && contactForm.controls.name.invalid) {
+    <div class="icon icon__invalid" (click)="fillDefault('name', 'Jeffrey Smith')"><p>!</p></div>
+    <small class="invalid" i18n>Please enter full name</small>
+  }
+  @if (contactForm.controls.name.touched && contactForm.controls.name.valid) {
+    <div class="icon icon__valid"><p>✔</p></div>
+  }
+  </div>
+      <div class="field">
+      <input type="text" id="email" formControlName="email" placeholder=" " />
+    <label for="email" i18n>Your email</label>
+      @if (contactForm.controls.email.touched && contactForm.controls.email.invalid) {
+    <div class="icon icon__invalid" (click)="fillDefault('email', 'jeffrey@smith.de')"><p>!</p></div>
+    <small class="invalid" i18n>email is not valid</small>
+  }
+  @if (contactForm.controls.email.touched && contactForm.controls.email.valid) {
+    <div class="icon icon__valid"><p>✔</p></div>
+  }
+  </div>
+      <div class="field">
+<textarea formControlName="message" placeholder=" "></textarea>
+    <label for="message" i18n>Your message</label>
+      @if (contactForm.controls.message.touched && contactForm.controls.message.invalid) {
+    <div class="icon icon__invalid" (click)="fillDefault('message', 'I come bearing an ambitious idea that may very well redefine the limits of digital excellence. Let’s create something extraordinary together.')"><p>!</p></div>
+    <small class="invalid" i18n></small>
+  }
+  @if (contactForm.controls.message.touched && contactForm.controls.message.valid) {
+    <div class="icon icon__valid"><p>✔</p></div>
+  }
+  </div>
       <label class="privacy">
         <input type="checkbox" name="privacy" formControlName="privacy" required />
         <span i18n>
@@ -31,6 +57,6 @@
       </label>
       <button type="submit" [disabled]="!contactForm.valid" i18n>send message</button>
     </form>
-    <div class="arrow_up"><img src="images/arrow.png" alt="Arrow Up" /></div>
+    <div class="arrow_up"><a href="#banner"><img src="images/arrow.png" alt="Arrow Up" /></a></div>
   </div></div>
 </section>

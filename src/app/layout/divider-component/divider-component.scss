@@ -1,0 +1,13 @@
+@use 'variables' as *;
+.divider {
+  position: relative;
+  padding-bottom: 4rem;
+}
+.divider_background {
+  position: absolute;
+  inset: 0;
+  background: black;
+  clip-path: polygon(0 0, 100% 100%, 0 100%);
+
+  margin-bottom: -1px;
+}
