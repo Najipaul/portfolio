@@ -82,14 +82,6 @@
           <context context-type="linenumber">31,32</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="5656388392004772224" datatype="html">
-        <source>email is not valid</source>
-        <target>E-Mail ist ungültig</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
-          <context context-type="linenumber">34,35</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="1391056849737890767" datatype="html">
         <source>Your message</source>
         <target>Deine Nachricht</target>
@@ -284,7 +276,7 @@
       </trans-unit>
       <trans-unit id="8439955599488894226" datatype="html">
         <source>Privacy Policy</source>
-        <target>Datenschutzerklärung</target>
+        <target>Datenschutz­erklärung</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
           <context context-type="linenumber">3,5</context>
@@ -392,6 +384,78 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/pages/privacy/privacy.html</context>
           <context context-type="linenumber">66,71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="contactEmailInvalid" datatype="html">
+        <source>Please enter a valid email address</source>
+        <target>Bitte gib eine gültige E-Mail-Adresse ein</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">33,34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="contactMessageInvalid" datatype="html">
+        <source>Please write a message (at least 10 characters)</source>
+        <target>Bitte schreibe eine Nachricht (mindestens 10 Zeichen)</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">43,44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="contactPrivacyInvalid" datatype="html">
+        <source>Please accept the privacy policy</source>
+        <target>Bitte akzeptiere die Datenschutzerklärung</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">57,60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="contactSuccess" datatype="html">
+        <source>Thank you! Your message has been sent.</source>
+        <target>Danke! Deine Nachricht wurde gesendet.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">63,64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="contactError" datatype="html">
+        <source>Sorry, something went wrong. Please try again later or write me an email.</source>
+        <target>Leider ist etwas schiefgelaufen. Bitte versuche es später noch einmal oder schreib mir eine E-Mail.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/contact-component/contact-component.html</context>
+          <context context-type="linenumber">65,67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="navAbout" datatype="html">
+        <source>About me</source>
+        <target>Über mich</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/header-component/header.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="navSkills" datatype="html">
+        <source>Skills</source>
+        <target>Fähigkeiten</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/header-component/header.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="navPortfolio" datatype="html">
+        <source>Portfolio</source>
+        <target>Portfolio</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/header-component/header.html</context>
+          <context context-type="linenumber">8,9</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="navContact" datatype="html">
+        <source>Contact</source>
+        <target>Kontakt</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/layout/header-component/header.html</context>
+          <context context-type="linenumber">9,12</context>
         </context-group>
       </trans-unit>
     </body>
