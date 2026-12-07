@@ -1,11 +1,31 @@
-<div class="header_wrapper" id="header">
+<div class="header_wrapper" id="header" #headerRef>
   <section class="header container">
-    <a href="#banner"><img src="icons/logo-nk.svg" alt="Logo" class="logo" /></a>
+    <a href="#banner" (click)="closeMenu()"><img src="icons/logo-nk.svg" alt="Logo" class="logo" /></a>
+
+    <nav class="nav" [class.open]="menuOpen" id="main-nav">
+      <a href="#about" (click)="closeMenu()" i18n="@@navAbout">About me</a>
+      <a href="#skills" (click)="closeMenu()" i18n="@@navSkills">Skills</a>
+      <a href="#portfolio" (click)="closeMenu()" i18n="@@navPortfolio">Portfolio</a>
+      <a href="#contact" (click)="closeMenu()" i18n="@@navContact">Contact</a>
+    </nav>
+
     <div class="menu">
       <div class="languages">
         <div class="theme_color" (click)="toggleColors()"></div>
-        <button class="de small_button" id="language" (click)="toggleLang()">{{ localeId.startsWith('de') ? 'EN' : 'DE' }}</button>
+        <button class="de small_button" id="language" (click)="toggleLang()">
+          {{ localeId.startsWith('de') ? 'EN' : 'DE' }}
+        </button>
       </div>
+      <button
+        class="burger"
+        [class.open]="menuOpen"
+        (click)="toggleMenu()"
+        aria-controls="main-nav"
+        [attr.aria-expanded]="menuOpen"
+        aria-label="Menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </section>
 </div>
