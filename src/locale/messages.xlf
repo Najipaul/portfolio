@@ -180,6 +180,9 @@
           <context context-type="sourcefile">src/app/layout/portfolio-component/portfolio-component.html</context>
           <context context-type="linenumber">27,29</context>
         </context-group>
+      </trans-unit>
+      <trans-unit id="projectJoinDescription" datatype="html">
+        <source> Join is a Kanban task manager built as a team project. Tasks can be created, assigned to contacts and moved across the board with drag and drop, while all tasks and contacts are stored in a Supabase database. </source>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/layout/portfolio-component/portfolio-component.html</context>
           <context context-type="linenumber">54,56</context>
