@@ -87,17 +87,10 @@ a {
 }
 
 
+// Keeps section titles below the fixed header after an anchor jump.
+// --header-height is measured and set by the header component.
 #about, #skills, #contact, #portfolio {
-  scroll-margin-top: 12vw;
-  @include responsive(lg) {
-    scroll-margin-top: 15vw;
-  }
-    @include responsive(md) {
-    scroll-margin-top: 20vw;
-  }
-      @include responsive(sm) {
-    scroll-margin-top: 35vw;
-  }
+  scroll-margin-top: calc(var(--header-height, 5rem) + 1rem);
 }
 
 @keyframes line {

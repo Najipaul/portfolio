@@ -1,0 +1,10 @@
+# Angular routing on Apache: serve index.html for app routes like /privacy or /imprint,
+# so reloading a subpage (or switching the language on it) does not end in a 404.
+# This file is copied into every locale folder (/ and /de/) by "ng build --localize".
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+  RewriteRule ^ index.html [L]
+</IfModule>

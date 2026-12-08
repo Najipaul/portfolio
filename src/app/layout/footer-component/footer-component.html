@@ -5,17 +5,20 @@
       <div class="footer_logo"><a href="#banner">
         <img src="icons/logo-nk.svg" alt="Logo" class="logo" /></a>
         <div class="footer_socials">
-          <a href="https://github.com/Najipaul" target="_blank">
+          <a href="https://github.com/Najipaul" target="_blank" rel="noopener">
             <img src="icons/github-logo.svg" alt="Git Logo"
           /></a>
           <a href="mailto:contact@naji-khalifeh.de" target="_blank">
           <img src="icons/mail-icon.svg" alt="Mail Logo" /></a>
-          <img src="icons/linkedin-logo.svg" alt="Linkedin Logo" />
+          @if (linkedinUrl) {
+            <a [href]="linkedinUrl" target="_blank" rel="noopener">
+              <img src="icons/linkedin-logo.svg" alt="Linkedin Logo" /></a>
+          }
         </div>
       </div>
       <div class="footer_legal">
         <p>© Naji Khalifeh 2026</p>
-        <a href="/imprint" i18n>Imprint</a>
+        <a routerLink="/imprint" i18n>Imprint</a>
       </div>
     </div>
   </div>
